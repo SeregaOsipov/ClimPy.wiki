@@ -1,1 +1,0 @@
-Infographics was produced by the aerosols_optical_properties_size_diags.py
