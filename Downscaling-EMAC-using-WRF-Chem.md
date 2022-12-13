@@ -16,11 +16,14 @@ Save EMAC output daily per file. Drop the first day due to 03:00 hour issue in t
 This example prepares 2017 (and similarly 2050) WRF simulation downscaled from EMAC for the Eastern Mediterranean and the Middle East (EMME) region. The file paths are on Mistral and need to be adjusted for your own setup.
 
 1. Unnetcdf EMAC output
-gogomammba  # initialize python
-python -u ${CLIMPY}/climpy/wrf/WPS_netcdf_ungrib/wps_unnetcdf_emac.py --emac_in=/work/mm0062/b302011/script/Osipov/simulations/AQABA/ --out=/work/mm0062/b302074/Data/AirQuality/EMME/IC_BC/2017/unnetcdf/ --emac_sim_label=MIM_STD________ --start_date=2017-06-15 --end_date=2017-10-01 >& log.unnetcdf_emac_2017
+
+`gogomammba  # initialize python`
+
+`python -u ${CLIMPY}/climpy/wrf/WPS_netcdf_ungrib/wps_unnetcdf_emac.py --emac_in=/work/mm0062/b302011/script/Osipov/simulations/AQABA/ --out=/work/mm0062/b302074/Data/AirQuality/EMME/IC_BC/2017/unnetcdf/ --emac_sim_label=MIM_STD________ --start_date=2017-06-15 --end_date=2017-10-01 >& log.unnetcdf_emac_2017`
 
 2. Prep WRF BCs & ICs
-cd /work/mm0062/b302074/AirQuality/AQABA/WPS_wrf-model
+
+`cd /work/mm0062/b302074/AirQuality/AQABA/WPS_wrf-model`
 
 TODO: To be completed
 
