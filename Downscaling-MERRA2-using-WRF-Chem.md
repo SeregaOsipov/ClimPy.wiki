@@ -1,4 +1,4 @@
-Below are the steps to downscale MERRA2 and prescribe IC and BC that I use on Levante. While the approach is general, the exact details are specific to the supercomputer infrastructure. 
+Below are the steps to downscale MERRA2 and prescribe dynamical and chemical IC and BC that I use on Levante. While the approach is general, the exact details are specific to the supercomputer infrastructure. 
 
 # AREAD (AQABA v2 ) campaign case
 
