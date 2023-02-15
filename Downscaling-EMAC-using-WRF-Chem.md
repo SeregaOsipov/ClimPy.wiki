@@ -39,7 +39,8 @@ python -u ${MERRA2BC}/emac2wrf/emac2wrf_main.py --hourly_interval=3 --do_IC --do
 
 prescribe CH4 to IC & BC
 ```
-data_dir=/work/mm0062/b302074/Data/AirQuality/AREAD/IC_BC/
+year=2017
+data_dir=/work/mm0062/b302074/Data/AirQuality/EMME/${year}/IC_BC/
 python -u ${CLIMATE_MODELLING}/Papers/AQABA/IC_BC/adjust_wrf_chem_IC_BC.py --wrf_dir=${data_dir} --do_IC --do_BC >& log.adjust_wrf_chem_IC_BC
 ```
 
