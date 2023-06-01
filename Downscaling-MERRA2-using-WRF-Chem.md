@@ -6,7 +6,7 @@ download and process MERRA2 data
 
 ```
 cd /work/mm0062/b302074/Data/NASA/MERRA2/
-download_merra2.sh >& log.log.merra2_download.aread
+./download_merra2.sh 2020-12-15 380 &> log.merra2_download.2017  # NCEC 2017
 ```
 
 Unnetcdf (into intermediate WPS format)
