@@ -4,6 +4,8 @@ There are two steps: meteorological & chemical.
 ## 1. Build the wrfinput & wrfbdy
 Use wps_unnetcdf_emac.py (similar to ungrib.exe) to extract EMAC output into the intermediate format. Next, run WPS normally using provided METGRID.TBL. I.e., run metgrid.exe, real.exe and so on.
 ## 2. Prescribe chemical IC & BC
+Preprocess using emac_pp.py, if the first time step at 03:00. 
+
 Configure and run emac2wrf_main.py (from Merra2BC project) to prescribe IC \& BC conditions. The mapping depends on the chem_opt choice. Current implementation support chem_opt 100 (106 and 108 should work). It is relatively easy to adopt the script for your chem_opt (see emac2wrf_config.py).
 3. Aux \& Hints.
 ### List of variables mapped from EMAC to WRF
@@ -29,6 +31,13 @@ run real
 ```
 
 Impose chemical IC & BC
+
+Pre-processing step to deal with the 03:00 hours output instead of 00:00 for the first file.
+Remember to edit the dates in the file
+
+```
+python -u ${CLIMATE_MODELLING}/Papers/EMME/emac_pp.py
+```
 
 ```
 gogomamba
